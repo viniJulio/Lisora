@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.env*
+.claude
+# versões antigas ficam só no computador
+versao-1
+versao-2
+versao-3
